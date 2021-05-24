@@ -34,3 +34,5 @@
 
 ## 8. Bonus
 * Ability to create a thread on other answers
+* Deleting questions and answers
+* Updating questions and answers
