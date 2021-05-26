@@ -37,8 +37,15 @@
 
 ## Answering Questions
 * As a logged in user I want to be able to answer vehicle related questions that have been posted by other users.
-  * I want to be able to view other 
+  * So contribute my functional expertise to the stack oil flow community.
 
 ## Up and Down Votes
+* As a logged in user I want to be able to vote on other users questions 
+  * So other users can discover these question that I found helpful or interesting.
+* As a logged in user I want to be able to vote on other users answers that were helpful or relevant.
+  * So the user who posted or is searching for the question can discover the answer that best fits their question.
 
 ## Searching for Questions 
+* As a visitor or user of the site, I would like to be able to search for questions that other users have posted.
+  * So I will be able to find questions that are similar to one that I have.
+  
