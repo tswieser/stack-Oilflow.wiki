@@ -31,8 +31,13 @@
       * So I can keep keep my information secure and private while not accessing 
 
 ## Ask Questions
+* As a logged in user, I want to be able to post a vehicle related question.
+  * I would like my question to be visible to other website visitors.
+    * So my questions can be answered by other authorized users.
 
 ## Answering Questions
+* As a logged in user I want to be able to answer vehicle related questions that have been posted by other users.
+  * I want to be able to view other 
 
 ## Up and Down Votes
 
