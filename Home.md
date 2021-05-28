@@ -7,6 +7,6 @@ Welcome to the stack-Oilflow wiki!
 
 [Database Schema](./database-schema)
 
-[API Documentation](./api_documentation)
+[API Documentation](./api-documentation)
 
-[Frontend Routes](./frontend_routes)
+[Frontend Routes](./Frontend-Routes)
