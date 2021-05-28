@@ -6,18 +6,11 @@
 ### Home Page 
 This rout will display the home page which will have links to navigate the website including login, signup, search, and question.
 * `GET /`  
-
-<p>
-
-
-</p>
-
+`    `
 ## `/users/:id`
 ### Users Profile 
 This route will bring a logged in user to their profile page 
 * `GET /user/:id`
-
-
 
 ## `/users/login`
 ### Log in page
@@ -25,21 +18,16 @@ This route will bring the user to a log in form
 * `GET /login`
 * `POST /login`
 
-
-
 ## `/users/signup`
 ### Sign up page
 This route will bring new users to a sign up page to create an account
 * `GET /signup`
 * `POST /signup`
 
-
-
 ## `/questions`
 ### Questions page
 This route will display a list of all of the questions in order by popularity and contain a link to ask a question.
 * `GET /questions`
-
 
 
 ## `/questions/ask`
