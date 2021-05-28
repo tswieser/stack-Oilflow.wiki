@@ -6,7 +6,7 @@
 ### Home Page 
 This rout will display the home page which will have links to navigate the website including login, signup, search, and question.
 * `GET /`  
-`    `
+
 ## `/users/:id`
 ### Users Profile 
 This route will bring a logged in user to their profile page 
