@@ -67,8 +67,8 @@ This route will display an individual question and include the ability to answer
 ## `/search`
 ### Search Page
 This route will display a list of questions that contain the search keyword entered by a visitor or user.
-* 'GET /search`
-* 'POST /search`
+* `GET /search`
+* `POST /search`
 
 
 
