@@ -1,5 +1,5 @@
 # Welcome to the stack-Oilflow wiki!
-Stack OilFlow, a stack overflow clone, is a social application that allows the users to share questions 
+Stack OilFlow, a stack overflow clone, is a social application that allows the users to share automotive related questions and answers.
 
 <br>
 
