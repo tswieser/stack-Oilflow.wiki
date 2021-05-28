@@ -58,6 +58,8 @@ This route will bring the user to a from to submit a question
 This route will display an individual question and include the ability to answer the question and view and vote on other questions.
 * `GET /questions/:id`
 * `POST /questions/:id`
+* `POST /question/:id/votes`
+* `POST /question/:id/answers/:id/votes`
 
 <br>
 <br>
