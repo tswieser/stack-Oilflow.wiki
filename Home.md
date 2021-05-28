@@ -6,3 +6,7 @@ Welcome to the stack-Oilflow wiki!
 [Users Stories](./users-stories)
 
 [Database Schema](./database-schema)
+
+[API Documentation](./api_documentation)
+
+[Frontend Routes](./frontend_routes)
