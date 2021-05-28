@@ -10,6 +10,8 @@
 |created_at | datetime| not null|
 |updated_at | datetime| not null|
 
+<br>
+<br>
 
 ## Questions 
 | Column name | Data type| Details |
@@ -22,6 +24,9 @@
 |updated_at | datetime| not null|
 * user_id references users table
 
+<br>
+<br>
+
 ## Question_likes
 | Column name | Data type| Details |
 |---|---|---|
@@ -32,6 +37,9 @@
 |updated_at | datetime| not null|
 * user_id references users table
 * question_id references questions table
+
+<br>
+<br>
 
 ## Answers
 | Column name | Data type| Details |
@@ -44,6 +52,9 @@
 |updated_at | datetime| not null|
 * user_id references users table
 * question_id references questions table
+
+<br>
+<br>
 
 ## Answers_likes
 | Column name | Data type| Details |
