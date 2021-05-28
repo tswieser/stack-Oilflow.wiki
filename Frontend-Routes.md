@@ -7,7 +7,10 @@
 This rout will display the home page which will have links to navigate the website including login, signup, search, and question.
 * `GET /`  
 
-<p></p>
+<p>
+
+
+</p>
 
 ## `/users/:id`
 ### Users Profile 
